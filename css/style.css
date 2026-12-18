@@ -1,0 +1,64 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #f4f7fb;
+  font-family: "Nunito", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+  font-size: 1.12rem;
+}
+
+
+h1,
+h2,
+h3 {
+  color: #0b2a6b;
+  font-family: "Metal Mania", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 2rem;
+  text-transform: capitalize;
+}
+
+nav a {
+  text-decoration: none;
+  color: #0B0404;
+}
+
+p {
+  color: #0B0404;
+}
+
+
+.card {
+  width: 100%;
+  border-radius: 10px;
+  background-color: rgb(113,156,214);
+}
+
+#title {
+  font-weight: 400;
+  color: blue;
+}
+
+.hero {
+  width: 100%;
+  min-height: 100vh;
+  background-image: url("../images/hero.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+
+/* F5F5F5 */
+
+/* 113,156,214 */
+
+/* dark text color */
+/* #aaaaaa (170, 170, 170) */
